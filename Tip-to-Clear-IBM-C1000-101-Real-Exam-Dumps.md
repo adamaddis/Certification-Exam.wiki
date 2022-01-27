@@ -17,7 +17,9 @@ Our Easy and Convenient IBM C1000-101 Exam Questions help you relax while you pr
 
 ### Draw Best Results with 2019 IBM CLOUD PROFESSIONAL SALES ENGINEER V1 Exam Questions:
 
-IBM C1000-101 dumps pdf help to boost your confidence in your skills as well. This improved level of confidence, in turn, gives a perfect score in the IBM CERTIFIED PROFESSIONAL SALES ENGINEER - CLOUD V1 exam. To test yourself you can use the provided Mock C1000-101 Questions. Our aim is to make the success come knocking at your door. 
+IBM C1000-101 dumps pdf help to boost your confidence in your skills as well. This improved level of confidence, in turn, gives a perfect score in the IBM CERTIFIED PROFESSIONAL SALES ENGINEER - CLOUD V1 exam. To test yourself you can use the provided Mock C1000-101 Questions. Our aim is to make the success come knocking at your door.
+
+![C1000-101](https://i.imgur.com/rSEYPun.png)
 
 ### Stress-Free IBM CERTIFIED PROFESSIONAL SALES ENGINEER - CLOUD V1 Exam PDF to Ensure 100 % Success:
 
